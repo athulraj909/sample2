@@ -335,13 +335,7 @@ h = {"name" : "John","age" : 30}
 #     print(i)
 #     i+=1
 
-items  = [1,2,3,4,5]
-for i in items:
-    if i == 3:
-        print("Item Is Found")
-        break
-else:
-    print("Item Is Not Found")
+
 
 
 a = 123
@@ -371,3 +365,8 @@ a = 123
 # while i < b:
 #     print(a[i])
 #     i += 1
+
+a = 10
+b= 20 
+c= a+b
+print(c)
